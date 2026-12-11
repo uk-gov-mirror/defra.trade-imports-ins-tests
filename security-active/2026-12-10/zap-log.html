@@ -1,0 +1,1079 @@
+<!doctype html><meta charset="utf-8"><title>zap.log</title><pre>2026-12-10 15:06:24,744 [ZAP-IO-Server-1-1] INFO  CommandLine - Job passiveScan-wait set maxDuration = 0
+2026-12-10 15:06:24,858 [ZAP-Automation] INFO  CommandLine - Job passiveScan-wait started
+2026-12-10 15:06:24,867 [ZAP-Automation] INFO  CommandLine - Job passiveScan-wait finished, time taken: 00:00:00
+2026-12-10 15:07:27,004 [ZAP-IO-Server-1-9] INFO  CommandLine - Job passiveScan-wait set maxDuration = 5
+2026-12-10 15:07:27,005 [ZAP-IO-Server-1-9] INFO  CommandLine - Job delay set time = 5
+2026-12-10 15:07:27,006 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set context = frontend
+2026-12-10 15:07:27,006 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set maxScanDurationInMins = 60
+2026-12-10 15:07:27,012 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set context = admin
+2026-12-10 15:07:27,012 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set maxScanDurationInMins = 60
+2026-12-10 15:07:27,015 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set context = ins
+2026-12-10 15:07:27,015 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set maxScanDurationInMins = 60
+2026-12-10 15:07:27,018 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set context = animals-backend
+2026-12-10 15:07:27,019 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set maxScanDurationInMins = 60
+2026-12-10 15:07:27,025 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set context = plants-backend
+2026-12-10 15:07:27,025 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set maxScanDurationInMins = 60
+2026-12-10 15:07:27,030 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set context = address-book
+2026-12-10 15:07:27,030 [ZAP-IO-Server-1-9] INFO  CommandLine - Job activeScan set maxScanDurationInMins = 60
+2026-12-10 15:07:27,035 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set template = traditional-json
+2026-12-10 15:07:27,035 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set reportDir = /zap/wrk/zap-report
+2026-12-10 15:07:27,035 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set reportFile = security-scan
+2026-12-10 15:07:27,036 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set reportTitle = trade-imports-animals — security scan
+2026-12-10 15:07:27,069 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set template = traditional-html
+2026-12-10 15:07:27,070 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set reportDir = /zap/wrk/zap-report
+2026-12-10 15:07:27,070 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set reportFile = security-scan
+2026-12-10 15:07:27,070 [ZAP-IO-Server-1-9] INFO  CommandLine - Job report set reportTitle = trade-imports-animals — security scan
+2026-12-10 15:07:27,138 [ZAP-Automation] INFO  CommandLine - Job passiveScan-wait started
+2026-12-10 15:07:27,139 [ZAP-Automation] INFO  CommandLine - Job passiveScan-wait finished, time taken: 00:00:00
+2026-12-10 15:07:27,139 [ZAP-Automation] INFO  CommandLine - Job delay started
+2026-12-10 15:07:32,140 [ZAP-Automation] INFO  CommandLine - Job delay ended after specified time 5
+2026-12-10 15:07:32,140 [ZAP-Automation] INFO  CommandLine - Job delay finished, time taken: 00:00:05
+2026-12-10 15:07:32,144 [ZAP-Automation] INFO  CommandLine - Job activeScan started
+2026-12-10 15:07:32,146 [ZAP-Automation] INFO  CommandLine - Job activeScan set default strength to MEDIUM
+2026-12-10 15:07:32,146 [ZAP-Automation] INFO  CommandLine - Job activeScan set default threshold to MEDIUM
+2026-12-10 15:07:32,147 [ZAP-Automation] INFO  CommandLine - Job activeScan set rule 40026 threshold to OFF
+2026-12-10 15:07:32,149 [ZAP-Automation] INFO  Scanner - scanner with ID 0 started
+2026-12-10 15:07:32,335 [ZAP-Scanner-0] INFO  HostProcess - Scanning 62 node(s) from http://localhost:3000
+2026-12-10 15:07:32,336 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | PathTraversalScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:01,491 [ZAP-ActiveScanner-4] ERROR PathTraversalScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.PathTraversalScanRule.sendAndCheckPayload(PathTraversalScanRule.java:581)
+	at org.zaproxy.zap.extension.ascanrules.PathTraversalScanRule.scan(PathTraversalScanRule.java:316)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:08:21,041 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | PathTraversalScanRule in 48.705s with 3280 message(s) sent and 22 alert(s) raised.
+2026-12-10 15:08:21,042 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | RemoteFileIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:44,729 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | RemoteFileIncludeScanRule in 23.687s with 2008 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:08:44,729 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SourceCodeDisclosureWebInfScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:44,730 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ShellShockScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:47,069 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SourceCodeDisclosureWebInfScanRule in 2.34s with 297 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:08:48,096 [ZAP-ActiveScanner-3] ERROR ShellShockScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.ShellShockScanRule.scan(ShellShockScanRule.java:147)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:08:50,129 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | ShellShockScanRule in 5.399s with 402 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:08:50,130 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | HeartBleedActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:50,131 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SourceCodeDisclosureCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:50,134 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | HeartBleedActiveScanRule in 0.004s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:08:50,610 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SourceCodeDisclosureCve20121823ScanRule in 0.479s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:08:50,610 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | RemoteCodeExecutionCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:08:51,701 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | RemoteCodeExecutionCve20121823ScanRule in 1.091s with 124 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:08:51,702 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ExternalRedirectScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:09:04,043 [ZAP-ActiveScanner-7] ERROR ExternalRedirectScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.ExternalRedirectScanRule.scan(ExternalRedirectScanRule.java:290)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:09:13,798 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | ExternalRedirectScanRule in 22.096s with 1809 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:09:13,798 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ServerSideIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:09:21,388 [ZAP-ActiveScanner-7] ERROR ServerSideIncludeScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.ServerSideIncludeScanRule.testServerSideInclude(ServerSideIncludeScanRule.java:178)
+	at org.zaproxy.zap.extension.ascanrules.ServerSideIncludeScanRule.scan(ServerSideIncludeScanRule.java:141)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:09:27,739 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | ServerSideIncludeScanRule in 13.941s with 804 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:09:27,740 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | CrossSiteScriptingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:09:37,406 [ZAP-ActiveScanner-0] ERROR CrossSiteScriptingScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.CrossSiteScriptingScanRule.scan(CrossSiteScriptingScanRule.java:898)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.zaproxy.zap.extension.ascanrules.CrossSiteScriptingScanRule.scan(CrossSiteScriptingScanRule.java:170)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:09:46,512 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | CrossSiteScriptingScanRule in 18.772s with 1041 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:09:46,512 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | PersistentXssPrimeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:09:48,428 [ZAP-ActiveScanner-4] ERROR PersistentXssPrimeScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.PersistentXssPrimeScanRule.scan(PersistentXssPrimeScanRule.java:97)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:09:49,405 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | PersistentXssPrimeScanRule in 2.893s with 201 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:09:49,405 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | PersistentXssSpiderScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:09:50,552 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | PersistentXssSpiderScanRule in 1.147s with 62 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:09:50,552 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | PersistentXssScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:09:50,873 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | PersistentXssScanRule in 0.321s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:09:50,873 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SqlInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:10:13,304 [ZAP-ActiveScanner-2] WARN  SqlInjectionScanRule - An error occurred checking a URL for SQL Injection vulnerabilities
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionScanRule.testErrorBasedSqlInjection(SqlInjectionScanRule.java:706)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionScanRule.scan(SqlInjectionScanRule.java:610)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:10:33,832 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SqlInjectionScanRule in 42.959s with 3671 message(s) sent and 52 alert(s) raised.
+2026-12-10 15:10:33,832 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SqlInjectionMySqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:10:46,916 [ZAP-ActiveScanner-3] ERROR SqlInjectionMySqlTimingScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionMySqlTimingScanRule.lambda$scan$0(SqlInjectionMySqlTimingScanRule.java:309)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionMySqlTimingScanRule.scan(SqlInjectionMySqlTimingScanRule.java:319)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:10:59,213 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SqlInjectionMySqlTimingScanRule in 25.38s with 2010 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:10:59,213 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SqlInjectionHypersonicTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:11:11,092 [ZAP-ActiveScanner-3] ERROR SqlInjectionHypersonicTimingScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionHypersonicTimingScanRule.lambda$scan$0(SqlInjectionHypersonicTimingScanRule.java:303)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionHypersonicTimingScanRule.scan(SqlInjectionHypersonicTimingScanRule.java:313)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:11:24,586 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SqlInjectionHypersonicTimingScanRule in 25.372s with 2010 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:11:24,586 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SqlInjectionOracleTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:11:31,094 [ZAP-ActiveScanner-4] ERROR SqlInjectionOracleTimingScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionOracleTimingScanRule.lambda$scan$0(SqlInjectionOracleTimingScanRule.java:235)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionOracleTimingScanRule.scan(SqlInjectionOracleTimingScanRule.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:11:37,713 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SqlInjectionOracleTimingScanRule in 13.127s with 1005 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:11:37,713 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SqlInjectionPostgreSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:11:43,998 [ZAP-ActiveScanner-1] WARN  SqlInjectionPostgreSqlTimingScanRule - An error occurred checking a URL for Postgres SQL Injection vulnerabilities
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionPostgreSqlTimingScanRule.lambda$scan$0(SqlInjectionPostgreSqlTimingScanRule.java:275)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionPostgreSqlTimingScanRule.scan(SqlInjectionPostgreSqlTimingScanRule.java:284)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:11:50,294 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SqlInjectionPostgreSqlTimingScanRule in 12.581s with 1005 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:11:50,294 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SqlInjectionMsSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:12:03,359 [ZAP-ActiveScanner-1] ERROR SqlInjectionMsSqlTimingScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionMsSqlTimingScanRule.lambda$scan$0(SqlInjectionMsSqlTimingScanRule.java:248)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.SqlInjectionMsSqlTimingScanRule.scan(SqlInjectionMsSqlTimingScanRule.java:258)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:12:17,548 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SqlInjectionMsSqlTimingScanRule in 27.254s with 2010 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:12:17,548 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | Log4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:12:17,549 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no Active Scan OAST service is selected] http://localhost:3000 | Log4ShellScanRule in 0.001s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:12:17,550 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | Spring4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:12:19,377 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | Spring4ShellScanRule in 1.827s with 125 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:12:19,377 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | React2ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:12:19,378 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | CodeInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:12:19,382 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | React2ShellScanRule in 0.005s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:12:29,474 [ZAP-ActiveScanner-7] ERROR CodeInjectionScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.CodeInjectionScanRule.testPhpInjection(CodeInjectionScanRule.java:211)
+	at org.zaproxy.zap.extension.ascanrules.CodeInjectionScanRule.scan(CodeInjectionScanRule.java:184)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:12:42,268 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | CodeInjectionScanRule in 22.89s with 1608 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:12:42,269 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | CommandInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:13:08,377 [ZAP-ActiveScanner-7] ERROR CommandInjectionScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.CommandInjectionScanRule.testCommandInjection(CommandInjectionScanRule.java:370)
+	at org.zaproxy.zap.extension.ascanrules.CommandInjectionScanRule.scan(CommandInjectionScanRule.java:314)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:13:43,610 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | CommandInjectionScanRule in 61.342s with 3819 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:13:43,610 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | XpathInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:13:48,065 [ZAP-ActiveScanner-0] ERROR XpathInjectionScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.XpathInjectionScanRule.scan(XpathInjectionScanRule.java:207)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:13:53,988 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | XpathInjectionScanRule in 10.378s with 603 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:13:53,988 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | XxeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:13:54,022 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | XxeScanRule in 0.034s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:13:54,023 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | PaddingOracleScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:13:54,579 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | PaddingOracleScanRule in 0.556s with 9 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:13:54,579 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | CloudMetadataScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:13:54,579 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SstiScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:13:54,755 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | CloudMetadataScanRule in 0.176s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:14:12,857 [ZAP-ActiveScanner-0] ERROR SstiScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SstiScanRule.searchForMathsExecution(SstiScanRule.java:399)
+	at org.zaproxy.zap.extension.ascanrules.SstiScanRule.reliableScan(SstiScanRule.java:298)
+	at org.zaproxy.zap.extension.ascanrules.SstiScanRule.scan(SstiScanRule.java:190)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:14:44,372 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SstiScanRule in 49.793s with 2814 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:14:44,372 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SstiBlindScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:15:00,508 [ZAP-ActiveScanner-2] ERROR SstiBlindScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.SstiBlindScanRule.lambda$checkIfCausesTimeDelay$0(SstiBlindScanRule.java:257)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.SstiBlindScanRule.checkIfCausesTimeDelay(SstiBlindScanRule.java:267)
+	at org.zaproxy.zap.extension.ascanrules.SstiBlindScanRule.timeBasedTests(SstiBlindScanRule.java:232)
+	at org.zaproxy.zap.extension.ascanrules.SstiBlindScanRule.scan(SstiBlindScanRule.java:200)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:15:28,768 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SstiBlindScanRule in 44.396s with 2412 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:15:28,768 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | CommandInjectionTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:15:48,901 [ZAP-ActiveScanner-1] ERROR CommandInjectionTimingScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.CommandInjectionTimingScanRule.lambda$testCommandInjection$0(CommandInjectionTimingScanRule.java:268)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.sendRequestAndTestConfidence(TimingUtils.java:125)
+	at org.zaproxy.addon.commonlib.timing.TimingUtils.checkTimingDependence(TimingUtils.java:91)
+	at org.zaproxy.zap.extension.ascanrules.CommandInjectionTimingScanRule.testCommandInjection(CommandInjectionTimingScanRule.java:280)
+	at org.zaproxy.zap.extension.ascanrules.CommandInjectionTimingScanRule.scan(CommandInjectionTimingScanRule.java:210)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:16:29,923 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | CommandInjectionTimingScanRule in 61.155s with 3216 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:16:29,923 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | DirectoryBrowsingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:16:32,074 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | DirectoryBrowsingScanRule in 2.151s with 62 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:16:32,075 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | HttpOnlySiteScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:16:32,075 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | BufferOverflowScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:16:32,104 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | HttpOnlySiteScanRule in 0.028s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:16:36,134 [ZAP-ActiveScanner-1] ERROR BufferOverflowScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.BufferOverflowScanRule.scan(BufferOverflowScanRule.java:132)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:16:39,990 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | BufferOverflowScanRule in 7.915s with 201 message(s) sent and 2 alert(s) raised.
+2026-12-10 15:16:39,990 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | FormatStringScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:16:51,255 [ZAP-ActiveScanner-7] ERROR FormatStringScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.FormatStringScanRule.scan(FormatStringScanRule.java:160)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:17:07,108 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | FormatStringScanRule in 27.118s with 587 message(s) sent and 6 alert(s) raised.
+2026-12-10 15:17:07,109 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | CrlfInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:17:16,409 [ZAP-ActiveScanner-0] ERROR CrlfInjectionScanRule - Error occurred while scanning a message:
+java.lang.IndexOutOfBoundsException: Index -1 out of bounds for length 1
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
+	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
+	at java.base/java.util.Objects.checkIndex(Objects.java:361)
+	at java.base/java.util.ArrayList.get(ArrayList.java:427)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:275)
+	at org.parosproxy.paros.core.scanner.VariantMultipartFormParameters.setParameter(VariantMultipartFormParameters.java:243)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.setParameter(AbstractAppParamPlugin.java:247)
+	at org.zaproxy.zap.extension.ascanrules.CrlfInjectionScanRule.scan(CrlfInjectionScanRule.java:134)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:233)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:136)
+	at org.parosproxy.paros.core.scanner.AbstractAppParamPlugin.scan(AbstractAppParamPlugin.java:96)
+	at org.parosproxy.paros.core.scanner.AbstractPlugin.run(AbstractPlugin.java:402)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-12-10 15:17:34,213 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | CrlfInjectionScanRule in 27.104s with 1407 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:17:34,214 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ParameterTamperScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,353 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | ParameterTamperScanRule in 67.139s with 1138 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:41,353 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ElmahScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,354 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | TraceAxdScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,358 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | ElmahScanRule in 0.005s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:41,448 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | TraceAxdScanRule in 0.094s with 25 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:41,448 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | HtAccessScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,696 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | HtAccessScanRule in 0.248s with 25 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:41,696 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | EnvFileScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,968 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | EnvFileScanRule in 0.272s with 25 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:41,969 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | HiddenFilesScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,977 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SpringActuatorScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,978 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ExponentialEntityExpansionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:41,989 [ZAP-ActiveScanner-1] INFO  HostProcess - completed host/plugin http://localhost:3000 | SpringActuatorScanRule in 0.011s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:42,061 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | HiddenFilesScanRule in 0.092s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:42,061 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | ExponentialEntityExpansionScanRule in 0.083s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:18:42,062 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | XsltInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:18:53,359 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,359 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,360 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,360 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,360 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,360 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,360 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:18:53,360 [ZAP-ActiveScanner-4] WARN  XsltInjectionScanRule - An error occurred while checking [POST] [http://localhost:3000/upload-and-scan/e85f469c-7b5c-4c3f-9f57-40ad950d858e] for XSLT Injection. Caught java.lang.IndexOutOfBoundsException Index -1 out of bounds for length 1
+2026-12-10 15:19:04,201 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | XsltInjectionScanRule in 22.139s with 556 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:04,201 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | HttpsAsHttpScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:04,236 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | HttpsAsHttpScanRule in 0.035s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:04,236 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | GetForPostScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:05,333 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | GetForPostScanRule in 1.097s with 36 message(s) sent and 3 alert(s) raised.
+2026-12-10 15:19:05,333 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | UserAgentScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:29,507 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | UserAgentScanRule in 24.173s with 744 message(s) sent and 543 alert(s) raised.
+2026-12-10 15:19:29,507 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | ScriptsActiveScanner strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:29,508 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no scripts enabled] http://localhost:3000 | ScriptsActiveScanner in 0s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:29,508 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SOAPActionSpoofingActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:29,542 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SOAPActionSpoofingActiveScanRule in 0.034s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:29,542 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3000 | SOAPXMLInjectionActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:29,593 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3000 | SOAPXMLInjectionActiveScanRule in 0.051s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:29,594 [ZAP-Scanner-0] INFO  HostProcess - completed host http://localhost:3000 in 717.44s with 628 alert(s) raised.
+2026-12-10 15:19:29,594 [Thread-740] INFO  Scanner - scanner with ID 0 completed in 717.445s
+2026-12-10 15:19:29,827 [ZAP-Automation] INFO  CommandLine - Job activeScan finished, time taken: 00:11:57
+2026-12-10 15:19:29,828 [ZAP-Automation] INFO  CommandLine - Job activeScan started
+2026-12-10 15:19:29,830 [ZAP-Automation] INFO  CommandLine - Job activeScan set default strength to MEDIUM
+2026-12-10 15:19:29,830 [ZAP-Automation] INFO  CommandLine - Job activeScan set default threshold to MEDIUM
+2026-12-10 15:19:29,830 [ZAP-Automation] INFO  CommandLine - Job activeScan set rule 40026 threshold to OFF
+2026-12-10 15:19:29,830 [ZAP-Automation] INFO  Scanner - scanner with ID 1 started
+2026-12-10 15:19:29,997 [ZAP-Scanner-0] INFO  HostProcess - Scanning 18 node(s) from http://localhost:3005
+2026-12-10 15:19:29,997 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | PathTraversalScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:47,241 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | PathTraversalScanRule in 17.244s with 165 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:47,241 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | RemoteFileIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:58,252 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | RemoteFileIncludeScanRule in 11.011s with 100 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:19:58,252 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SourceCodeDisclosureWebInfScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:19:58,252 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ShellShockScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:01,632 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SourceCodeDisclosureWebInfScanRule in 3.38s with 296 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:01,633 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | ShellShockScanRule in 3.381s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:01,633 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | HeartBleedActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:01,634 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SourceCodeDisclosureCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:01,645 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | HeartBleedActiveScanRule in 0.012s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:01,725 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SourceCodeDisclosureCve20121823ScanRule in 0.091s with 14 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:01,726 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | RemoteCodeExecutionCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:02,223 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | RemoteCodeExecutionCve20121823ScanRule in 0.497s with 36 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:02,224 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ExternalRedirectScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:12,164 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | ExternalRedirectScanRule in 9.94s with 90 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:12,165 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ServerSideIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:16,653 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | ServerSideIncludeScanRule in 4.488s with 40 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:16,653 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | CrossSiteScriptingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:22,195 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | CrossSiteScriptingScanRule in 5.542s with 50 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:22,195 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | PersistentXssPrimeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:23,331 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | PersistentXssPrimeScanRule in 1.136s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:23,331 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | PersistentXssSpiderScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:24,655 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | PersistentXssSpiderScanRule in 1.324s with 18 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:24,655 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | PersistentXssScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:24,694 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | PersistentXssScanRule in 0.039s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:24,695 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SqlInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:20:57,403 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SqlInjectionScanRule in 32.709s with 252 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:20:57,403 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SqlInjectionMySqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:08,316 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SqlInjectionMySqlTimingScanRule in 10.913s with 100 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:08,317 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SqlInjectionHypersonicTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:19,203 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SqlInjectionHypersonicTimingScanRule in 10.885s with 100 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:19,203 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SqlInjectionOracleTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:24,707 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SqlInjectionOracleTimingScanRule in 5.504s with 50 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:24,707 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SqlInjectionPostgreSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:30,201 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SqlInjectionPostgreSqlTimingScanRule in 5.493s with 50 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:30,201 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SqlInjectionMsSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:41,040 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SqlInjectionMsSqlTimingScanRule in 10.839s with 100 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:41,040 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | Log4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:41,040 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no Active Scan OAST service is selected] http://localhost:3005 | Log4ShellScanRule in 0s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:41,040 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | Spring4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:43,093 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | Spring4ShellScanRule in 2.053s with 37 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:43,093 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | React2ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:43,094 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | CodeInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:21:43,109 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | React2ShellScanRule in 0.016s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:51,868 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | CodeInjectionScanRule in 8.774s with 80 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:21:51,868 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | CommandInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:12,940 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | CommandInjectionScanRule in 21.072s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:12,940 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | XpathInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:16,377 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | XpathInjectionScanRule in 3.437s with 30 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:16,377 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | XxeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:16,431 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | XxeScanRule in 0.054s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:16,431 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | PaddingOracleScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:16,515 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | PaddingOracleScanRule in 0.084s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:16,515 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | CloudMetadataScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:16,516 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SstiScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:16,911 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | CloudMetadataScanRule in 0.396s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:32,055 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SstiScanRule in 15.539s with 140 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:32,055 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SstiBlindScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:22:45,353 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SstiBlindScanRule in 13.298s with 120 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:22:45,354 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | CommandInjectionTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:02,920 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | CommandInjectionTimingScanRule in 17.567s with 160 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:02,921 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | DirectoryBrowsingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:04,061 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | DirectoryBrowsingScanRule in 1.14s with 18 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:04,061 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | HttpOnlySiteScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:04,061 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | BufferOverflowScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:04,071 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | HttpOnlySiteScanRule in 0.01s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:05,228 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | BufferOverflowScanRule in 1.167s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:05,229 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | FormatStringScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:08,473 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | FormatStringScanRule in 3.244s with 22 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:08,473 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | CrlfInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:16,161 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | CrlfInjectionScanRule in 7.688s with 70 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:16,162 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ParameterTamperScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:24,789 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | ParameterTamperScanRule in 8.627s with 46 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:24,789 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ElmahScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:24,789 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | TraceAxdScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:24,802 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | ElmahScanRule in 0.013s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:24,870 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | TraceAxdScanRule in 0.081s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:24,871 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | HtAccessScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:24,946 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | HtAccessScanRule in 0.075s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:24,946 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | EnvFileScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:25,016 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | EnvFileScanRule in 0.07s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:25,016 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | HiddenFilesScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:25,018 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SpringActuatorScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:25,019 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ExponentialEntityExpansionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:25,074 [ZAP-ActiveScanner-1] INFO  HostProcess - completed host/plugin http://localhost:3005 | SpringActuatorScanRule in 0.056s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:25,670 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | HiddenFilesScanRule in 0.654s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:25,670 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | ExponentialEntityExpansionScanRule in 0.651s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:25,670 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | XsltInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:33,962 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | XsltInjectionScanRule in 8.292s with 72 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:33,962 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | HttpsAsHttpScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:34,007 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | HttpsAsHttpScanRule in 0.045s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:34,007 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | GetForPostScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:35,032 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | GetForPostScanRule in 1.024s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:35,032 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | UserAgentScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:48,826 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | UserAgentScanRule in 13.794s with 216 message(s) sent and 76 alert(s) raised.
+2026-12-10 15:23:48,826 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | ScriptsActiveScanner strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:48,827 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no scripts enabled] http://localhost:3005 | ScriptsActiveScanner in 0.001s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:48,827 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SOAPActionSpoofingActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:48,868 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SOAPActionSpoofingActiveScanRule in 0.041s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:48,868 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3005 | SOAPXMLInjectionActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:48,907 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3005 | SOAPXMLInjectionActiveScanRule in 0.039s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:48,907 [ZAP-Scanner-0] INFO  HostProcess - completed host http://localhost:3005 in 259.075s with 76 alert(s) raised.
+2026-12-10 15:23:48,907 [Thread-3294] INFO  Scanner - scanner with ID 1 completed in 259.077s
+2026-12-10 15:23:49,402 [ZAP-Automation] INFO  CommandLine - Job activeScan finished, time taken: 00:04:19
+2026-12-10 15:23:49,402 [ZAP-Automation] INFO  CommandLine - Job activeScan started
+2026-12-10 15:23:49,404 [ZAP-Automation] INFO  CommandLine - Job activeScan set default strength to MEDIUM
+2026-12-10 15:23:49,404 [ZAP-Automation] INFO  CommandLine - Job activeScan set default threshold to MEDIUM
+2026-12-10 15:23:49,404 [ZAP-Automation] INFO  CommandLine - Job activeScan set rule 40026 threshold to OFF
+2026-12-10 15:23:49,405 [ZAP-Automation] INFO  Scanner - scanner with ID 2 started
+2026-12-10 15:23:49,427 [ZAP-Scanner-0] INFO  HostProcess - Scanning 20 node(s) from http://localhost:3002
+2026-12-10 15:23:49,428 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | PathTraversalScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:54,332 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | PathTraversalScanRule in 4.904s with 632 message(s) sent and 2 alert(s) raised.
+2026-12-10 15:23:54,332 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | RemoteFileIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:55,906 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | RemoteFileIncludeScanRule in 1.574s with 400 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:55,906 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SourceCodeDisclosureWebInfScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:55,907 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ShellShockScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:56,508 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SourceCodeDisclosureWebInfScanRule in 0.602s with 297 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:56,509 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | ShellShockScanRule in 0.603s with 80 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:56,509 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | HeartBleedActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:56,509 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SourceCodeDisclosureCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:56,517 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | HeartBleedActiveScanRule in 0.008s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:56,536 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SourceCodeDisclosureCve20121823ScanRule in 0.027s with 14 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:56,536 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | RemoteCodeExecutionCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:56,586 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | RemoteCodeExecutionCve20121823ScanRule in 0.05s with 40 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:56,586 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ExternalRedirectScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:57,918 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | ExternalRedirectScanRule in 1.332s with 360 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:57,918 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ServerSideIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:23:59,101 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | ServerSideIncludeScanRule in 1.183s with 160 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:23:59,101 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | CrossSiteScriptingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:00,859 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | CrossSiteScriptingScanRule in 1.758s with 244 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:00,860 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | PersistentXssPrimeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:01,108 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | PersistentXssPrimeScanRule in 0.249s with 40 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:01,108 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | PersistentXssSpiderScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:01,340 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | PersistentXssSpiderScanRule in 0.232s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:01,340 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | PersistentXssScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:02,791 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | PersistentXssScanRule in 1.451s with 109 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:02,791 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SqlInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:06,763 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SqlInjectionScanRule in 3.972s with 880 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:06,764 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SqlInjectionMySqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:08,134 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SqlInjectionMySqlTimingScanRule in 1.37s with 400 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:08,134 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SqlInjectionHypersonicTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:09,448 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SqlInjectionHypersonicTimingScanRule in 1.314s with 400 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:09,448 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SqlInjectionOracleTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:10,293 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SqlInjectionOracleTimingScanRule in 0.845s with 200 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:10,293 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SqlInjectionPostgreSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:10,968 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SqlInjectionPostgreSqlTimingScanRule in 0.675s with 200 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:10,968 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SqlInjectionMsSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:12,331 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SqlInjectionMsSqlTimingScanRule in 1.363s with 400 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:12,331 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | Log4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:12,331 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no Active Scan OAST service is selected] http://localhost:3002 | Log4ShellScanRule in 0s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:12,331 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | Spring4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:12,770 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | Spring4ShellScanRule in 0.439s with 41 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:12,770 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | React2ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:12,770 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | CodeInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:12,772 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | React2ShellScanRule in 0.002s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:14,118 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | CodeInjectionScanRule in 1.348s with 320 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:14,118 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | CommandInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:17,055 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | CommandInjectionScanRule in 2.937s with 760 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:17,055 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | XpathInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:17,512 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | XpathInjectionScanRule in 0.457s with 120 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:17,512 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | XxeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:17,524 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | XxeScanRule in 0.012s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:17,525 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | PaddingOracleScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:17,552 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | PaddingOracleScanRule in 0.028s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:17,552 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | CloudMetadataScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:17,553 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SstiScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:17,605 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | CloudMetadataScanRule in 0.053s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:23,194 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SstiScanRule in 5.641s with 560 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:23,194 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SstiBlindScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:24,715 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SstiBlindScanRule in 1.521s with 480 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:24,715 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | CommandInjectionTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:27,181 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | CommandInjectionTimingScanRule in 2.466s with 640 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:27,182 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | DirectoryBrowsingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:27,430 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | DirectoryBrowsingScanRule in 0.248s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:27,431 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | HttpOnlySiteScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:27,431 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | BufferOverflowScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:27,439 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | HttpOnlySiteScanRule in 0.008s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:27,678 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | BufferOverflowScanRule in 0.247s with 40 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:27,678 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | FormatStringScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:28,410 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | FormatStringScanRule in 0.732s with 120 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:28,410 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | CrlfInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:29,407 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | CrlfInjectionScanRule in 0.997s with 280 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:29,407 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ParameterTamperScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,546 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | ParameterTamperScanRule in 2.139s with 232 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,546 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ElmahScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,547 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | TraceAxdScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,556 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | ElmahScanRule in 0.01s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,770 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | TraceAxdScanRule in 0.223s with 7 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,770 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | HtAccessScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,796 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | HtAccessScanRule in 0.026s with 7 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,796 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | EnvFileScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,819 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | EnvFileScanRule in 0.023s with 7 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,820 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | HiddenFilesScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,822 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SpringActuatorScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,823 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ExponentialEntityExpansionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:31,832 [ZAP-ActiveScanner-1] INFO  HostProcess - completed host/plugin http://localhost:3002 | SpringActuatorScanRule in 0.01s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,933 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | HiddenFilesScanRule in 0.114s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,933 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | ExponentialEntityExpansionScanRule in 0.111s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:31,933 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | XsltInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:32,611 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | XsltInjectionScanRule in 0.678s with 116 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:32,612 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | HttpsAsHttpScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:32,629 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | HttpsAsHttpScanRule in 0.017s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:32,629 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | GetForPostScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:32,677 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | GetForPostScanRule in 0.048s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:32,677 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | UserAgentScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,094 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | UserAgentScanRule in 1.417s with 240 message(s) sent and 120 alert(s) raised.
+2026-12-10 15:24:34,094 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | ScriptsActiveScanner strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,094 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no scripts enabled] http://localhost:3002 | ScriptsActiveScanner in 0s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,095 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SOAPActionSpoofingActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,108 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SOAPActionSpoofingActiveScanRule in 0.014s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,108 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:3002 | SOAPXMLInjectionActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,126 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:3002 | SOAPXMLInjectionActiveScanRule in 0.018s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,126 [ZAP-Scanner-0] INFO  HostProcess - completed host http://localhost:3002 in 44.72s with 122 alert(s) raised.
+2026-12-10 15:24:34,126 [Thread-4044] INFO  Scanner - scanner with ID 2 completed in 44.721s
+2026-12-10 15:24:34,439 [ZAP-Automation] INFO  CommandLine - Job activeScan finished, time taken: 00:00:45
+2026-12-10 15:24:34,440 [ZAP-Automation] INFO  CommandLine - Job activeScan started
+2026-12-10 15:24:34,442 [ZAP-Automation] INFO  CommandLine - Job activeScan set default strength to MEDIUM
+2026-12-10 15:24:34,442 [ZAP-Automation] INFO  CommandLine - Job activeScan set default threshold to MEDIUM
+2026-12-10 15:24:34,442 [ZAP-Automation] INFO  CommandLine - Job activeScan set rule 40026 threshold to OFF
+2026-12-10 15:24:34,442 [ZAP-Automation] INFO  Scanner - scanner with ID 3 started
+2026-12-10 15:24:34,461 [ZAP-Scanner-0] INFO  HostProcess - Scanning 6 node(s) from http://localhost:8085
+2026-12-10 15:24:34,462 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | PathTraversalScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,581 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | PathTraversalScanRule in 0.119s with 36 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,581 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | RemoteFileIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,648 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | RemoteFileIncludeScanRule in 0.067s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,648 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SourceCodeDisclosureWebInfScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,648 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ShellShockScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,660 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SourceCodeDisclosureWebInfScanRule in 0.012s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,666 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | ShellShockScanRule in 0.018s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,666 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | HeartBleedActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,666 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SourceCodeDisclosureCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,676 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | HeartBleedActiveScanRule in 0.009s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,680 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SourceCodeDisclosureCve20121823ScanRule in 0.014s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,681 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | RemoteCodeExecutionCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,693 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | RemoteCodeExecutionCve20121823ScanRule in 0.012s with 12 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,693 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ExternalRedirectScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,750 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | ExternalRedirectScanRule in 0.057s with 18 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,750 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ServerSideIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,779 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | ServerSideIncludeScanRule in 0.029s with 8 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,779 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | CrossSiteScriptingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,810 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | CrossSiteScriptingScanRule in 0.031s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,810 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | PersistentXssPrimeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,822 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | PersistentXssPrimeScanRule in 0.012s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,822 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | PersistentXssSpiderScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,840 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | PersistentXssSpiderScanRule in 0.018s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,840 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | PersistentXssScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:34,850 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | PersistentXssScanRule in 0.01s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:34,850 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SqlInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,030 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SqlInjectionScanRule in 0.18s with 46 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,030 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SqlInjectionMySqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,101 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SqlInjectionMySqlTimingScanRule in 0.071s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,101 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SqlInjectionHypersonicTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,149 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SqlInjectionHypersonicTimingScanRule in 0.048s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,149 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SqlInjectionOracleTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,191 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SqlInjectionOracleTimingScanRule in 0.042s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,191 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SqlInjectionPostgreSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,219 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SqlInjectionPostgreSqlTimingScanRule in 0.028s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,219 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SqlInjectionMsSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,266 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SqlInjectionMsSqlTimingScanRule in 0.047s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,266 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | Log4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,267 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no Active Scan OAST service is selected] http://localhost:8085 | Log4ShellScanRule in 0.001s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,267 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | Spring4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,283 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | Spring4ShellScanRule in 0.016s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,284 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | React2ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,284 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | CodeInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,289 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | React2ShellScanRule in 0.005s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,336 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | CodeInjectionScanRule in 0.052s with 16 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,337 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | CommandInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,488 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | CommandInjectionScanRule in 0.152s with 38 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,488 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | XpathInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,504 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | XpathInjectionScanRule in 0.016s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,504 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | XxeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,510 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | XxeScanRule in 0.006s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,511 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | PaddingOracleScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,517 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | PaddingOracleScanRule in 0.006s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,517 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | CloudMetadataScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,517 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SstiScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,560 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | CloudMetadataScanRule in 0.043s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,597 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SstiScanRule in 0.08s with 28 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,597 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SstiBlindScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,654 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SstiBlindScanRule in 0.057s with 24 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,654 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | CommandInjectionTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,755 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | CommandInjectionTimingScanRule in 0.101s with 32 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,755 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | DirectoryBrowsingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,765 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | DirectoryBrowsingScanRule in 0.01s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,765 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | HttpOnlySiteScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,765 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | BufferOverflowScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,774 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | HttpOnlySiteScanRule in 0.009s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,781 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | BufferOverflowScanRule in 0.016s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,782 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | FormatStringScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,815 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | FormatStringScanRule in 0.033s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,815 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | CrlfInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,854 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | CrlfInjectionScanRule in 0.039s with 14 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,855 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ParameterTamperScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,864 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | ParameterTamperScanRule in 0.009s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,865 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ElmahScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,865 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | TraceAxdScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,876 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | ElmahScanRule in 0.011s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,885 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | TraceAxdScanRule in 0.02s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,885 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | HtAccessScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,899 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | HtAccessScanRule in 0.014s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,899 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | EnvFileScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,911 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | EnvFileScanRule in 0.012s with 4 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:35,912 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | HiddenFilesScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,913 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SpringActuatorScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,914 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ExponentialEntityExpansionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:35,930 [ZAP-ActiveScanner-1] INFO  HostProcess - completed host/plugin http://localhost:8085 | SpringActuatorScanRule in 0.017s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,091 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | HiddenFilesScanRule in 0.178s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,091 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | ExponentialEntityExpansionScanRule in 0.177s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,091 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | XsltInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,137 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | XsltInjectionScanRule in 0.046s with 12 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,137 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | HttpsAsHttpScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,146 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | HttpsAsHttpScanRule in 0.009s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,146 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | GetForPostScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,156 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | GetForPostScanRule in 0.01s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,156 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | UserAgentScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,328 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | UserAgentScanRule in 0.172s with 72 message(s) sent and 72 alert(s) raised.
+2026-12-10 15:24:36,328 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | ScriptsActiveScanner strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,328 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no scripts enabled] http://localhost:8085 | ScriptsActiveScanner in 0s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,328 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SOAPActionSpoofingActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,339 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SOAPActionSpoofingActiveScanRule in 0.011s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,339 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8085 | SOAPXMLInjectionActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,349 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8085 | SOAPXMLInjectionActiveScanRule in 0.01s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:36,349 [ZAP-Scanner-0] INFO  HostProcess - completed host http://localhost:8085 in 1.905s with 72 alert(s) raised.
+2026-12-10 15:24:36,349 [Thread-4876] INFO  Scanner - scanner with ID 3 completed in 1.907s
+2026-12-10 15:24:36,445 [ZAP-Automation] INFO  CommandLine - Job activeScan finished, time taken: 00:00:02
+2026-12-10 15:24:36,446 [ZAP-Automation] INFO  CommandLine - Job activeScan started
+2026-12-10 15:24:36,447 [ZAP-Automation] INFO  CommandLine - Job activeScan set default strength to MEDIUM
+2026-12-10 15:24:36,447 [ZAP-Automation] INFO  CommandLine - Job activeScan set default threshold to MEDIUM
+2026-12-10 15:24:36,447 [ZAP-Automation] INFO  CommandLine - Job activeScan set rule 40026 threshold to OFF
+2026-12-10 15:24:36,447 [ZAP-Automation] INFO  Scanner - scanner with ID 4 started
+2026-12-10 15:24:36,448 [Thread-5134] INFO  Scanner - scanner with ID 4 completed in 0.001s
+2026-12-10 15:24:36,948 [ZAP-Automation] INFO  CommandLine - Job activeScan finished, time taken: 00:00:00
+2026-12-10 15:24:36,948 [ZAP-Automation] INFO  CommandLine - Job activeScan started
+2026-12-10 15:24:36,950 [ZAP-Automation] INFO  CommandLine - Job activeScan set default strength to MEDIUM
+2026-12-10 15:24:36,950 [ZAP-Automation] INFO  CommandLine - Job activeScan set default threshold to MEDIUM
+2026-12-10 15:24:36,950 [ZAP-Automation] INFO  CommandLine - Job activeScan set rule 40026 threshold to OFF
+2026-12-10 15:24:36,950 [ZAP-Automation] INFO  Scanner - scanner with ID 5 started
+2026-12-10 15:24:36,975 [ZAP-Scanner-1] INFO  HostProcess - Scanning 10 node(s) from http://localhost:8089
+2026-12-10 15:24:36,975 [ZAP-Scanner-0] INFO  HostProcess - Scanning 10 node(s) from http://localhost:8089
+2026-12-10 15:24:36,975 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | PathTraversalScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:36,975 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | PathTraversalScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:38,324 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | PathTraversalScanRule in 1.349s with 312 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:38,324 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | RemoteFileIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:38,341 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | PathTraversalScanRule in 1.366s with 312 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:38,342 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | RemoteFileIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:38,988 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | RemoteFileIncludeScanRule in 0.664s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:38,988 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SourceCodeDisclosureWebInfScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:38,988 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ShellShockScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,000 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SourceCodeDisclosureWebInfScanRule in 0.011s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,072 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | RemoteFileIncludeScanRule in 0.73s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,072 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SourceCodeDisclosureWebInfScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,075 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ShellShockScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,106 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SourceCodeDisclosureWebInfScanRule in 0.033s with 6 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,127 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | ShellShockScanRule in 0.139s with 38 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,127 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | HeartBleedActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,128 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SourceCodeDisclosureCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,148 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HeartBleedActiveScanRule in 0.02s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,169 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SourceCodeDisclosureCve20121823ScanRule in 0.041s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,169 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | RemoteCodeExecutionCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,210 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ShellShockScanRule in 0.136s with 38 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,211 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | HeartBleedActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,211 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SourceCodeDisclosureCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,214 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | RemoteCodeExecutionCve20121823ScanRule in 0.045s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,215 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ExternalRedirectScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,216 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HeartBleedActiveScanRule in 0.005s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,233 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SourceCodeDisclosureCve20121823ScanRule in 0.022s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,233 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | RemoteCodeExecutionCve20121823ScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,271 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | RemoteCodeExecutionCve20121823ScanRule in 0.038s with 20 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,272 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ExternalRedirectScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,899 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | ExternalRedirectScanRule in 0.684s with 171 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,899 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ServerSideIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:39,982 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ExternalRedirectScanRule in 0.71s with 171 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:39,983 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ServerSideIncludeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,178 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | ServerSideIncludeScanRule in 0.279s with 76 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,178 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | CrossSiteScriptingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,270 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ServerSideIncludeScanRule in 0.287s with 76 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,270 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | CrossSiteScriptingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,536 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | CrossSiteScriptingScanRule in 0.358s with 80 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,537 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | PersistentXssPrimeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,605 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | PersistentXssPrimeScanRule in 0.068s with 19 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,605 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | PersistentXssSpiderScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,613 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CrossSiteScriptingScanRule in 0.343s with 80 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,613 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | PersistentXssPrimeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,686 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | PersistentXssSpiderScanRule in 0.081s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,686 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | PersistentXssScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,723 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | PersistentXssPrimeScanRule in 0.11s with 19 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,723 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | PersistentXssSpiderScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,726 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | PersistentXssScanRule in 0.04s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,726 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,824 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | PersistentXssSpiderScanRule in 0.101s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,824 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | PersistentXssScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:40,883 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | PersistentXssScanRule in 0.059s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:40,883 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:42,900 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionScanRule in 2.174s with 434 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:42,900 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionMySqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:43,111 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionScanRule in 2.228s with 434 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:43,112 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionMySqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:43,437 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionMySqlTimingScanRule in 0.537s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:43,437 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionHypersonicTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:43,793 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionMySqlTimingScanRule in 0.682s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:43,793 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionHypersonicTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:44,247 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionHypersonicTimingScanRule in 0.81s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:44,247 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionOracleTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:44,642 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionHypersonicTimingScanRule in 0.849s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:44,642 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionOracleTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:44,747 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionOracleTimingScanRule in 0.5s with 95 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:44,747 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionPostgreSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:44,991 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionOracleTimingScanRule in 0.349s with 95 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:44,991 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionPostgreSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,035 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionPostgreSqlTimingScanRule in 0.288s with 95 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,035 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionMsSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,282 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionPostgreSqlTimingScanRule in 0.291s with 95 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,282 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SqlInjectionMsSqlTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,750 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionMsSqlTimingScanRule in 0.715s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,750 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | Log4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,751 [ZAP-Scanner-1] INFO  HostProcess - skipped plugin [no Active Scan OAST service is selected] http://localhost:8089 | Log4ShellScanRule in 0.001s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,751 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | Spring4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,831 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | Spring4ShellScanRule in 0.08s with 21 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,831 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | React2ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,831 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | CodeInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,837 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | React2ShellScanRule in 0.006s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,931 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SqlInjectionMsSqlTimingScanRule in 0.649s with 190 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,933 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | Log4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:45,934 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no Active Scan OAST service is selected] http://localhost:8089 | Log4ShellScanRule in 0.001s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:45,935 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | Spring4ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:46,011 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | Spring4ShellScanRule in 0.076s with 21 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:46,011 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | React2ShellScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:46,012 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | CodeInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:46,014 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | React2ShellScanRule in 0.003s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:46,402 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | CodeInjectionScanRule in 0.571s with 152 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:46,403 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | CommandInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:46,562 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CodeInjectionScanRule in 0.55s with 152 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:46,562 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | CommandInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:47,763 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | CommandInjectionScanRule in 1.361s with 361 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:47,763 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | XpathInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:47,857 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CommandInjectionScanRule in 1.295s with 361 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:47,858 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | XpathInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,087 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | XpathInjectionScanRule in 0.324s with 57 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,087 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | XxeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,117 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | XxeScanRule in 0.03s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,117 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | PaddingOracleScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,156 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | PaddingOracleScanRule in 0.038s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,156 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | CloudMetadataScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,157 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SstiScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,212 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | XpathInjectionScanRule in 0.354s with 57 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,213 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | XxeScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,255 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | XxeScanRule in 0.043s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,256 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | PaddingOracleScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,309 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CloudMetadataScanRule in 0.153s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,311 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | PaddingOracleScanRule in 0.055s with 3 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:48,312 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | CloudMetadataScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,313 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SstiScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:48,452 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CloudMetadataScanRule in 0.14s with 13 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:49,134 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SstiScanRule in 0.977s with 266 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:49,134 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SstiBlindScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:49,279 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SstiScanRule in 0.966s with 266 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:49,279 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SstiBlindScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:50,067 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SstiBlindScanRule in 0.933s with 228 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:50,067 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | CommandInjectionTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:50,145 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SstiBlindScanRule in 0.866s with 228 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:50,146 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | CommandInjectionTimingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,103 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | CommandInjectionTimingScanRule in 1.036s with 304 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,103 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | DirectoryBrowsingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,120 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | DirectoryBrowsingScanRule in 0.017s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,120 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | HttpOnlySiteScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,121 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | BufferOverflowScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,128 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HttpOnlySiteScanRule in 0.008s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,239 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | BufferOverflowScanRule in 0.118s with 19 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,240 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | FormatStringScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,258 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CommandInjectionTimingScanRule in 1.112s with 304 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,258 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | DirectoryBrowsingScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,367 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | DirectoryBrowsingScanRule in 0.109s with 10 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,367 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | HttpOnlySiteScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,381 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | BufferOverflowScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,395 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HttpOnlySiteScanRule in 0.027s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,513 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | BufferOverflowScanRule in 0.138s with 19 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,513 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | FormatStringScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,515 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | FormatStringScanRule in 0.276s with 57 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,515 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | CrlfInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,756 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | FormatStringScanRule in 0.243s with 57 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,756 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | CrlfInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:51,929 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | CrlfInjectionScanRule in 0.414s with 133 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:51,930 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ParameterTamperScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,143 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | CrlfInjectionScanRule in 0.387s with 133 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,143 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ParameterTamperScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,634 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | ParameterTamperScanRule in 0.704s with 133 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,634 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ElmahScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,635 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | TraceAxdScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,640 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ElmahScanRule in 0.006s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,650 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | TraceAxdScanRule in 0.015s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,650 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | HtAccessScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,663 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | HtAccessScanRule in 0.013s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,663 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | EnvFileScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,675 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | EnvFileScanRule in 0.012s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,676 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | HiddenFilesScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,678 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SpringActuatorScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,680 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ExponentialEntityExpansionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,689 [ZAP-ActiveScanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SpringActuatorScanRule in 0.011s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,737 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ParameterTamperScanRule in 0.594s with 133 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,738 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ElmahScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,738 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | TraceAxdScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,747 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ElmahScanRule in 0.009s with 1 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,763 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | TraceAxdScanRule in 0.025s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,763 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | HtAccessScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,773 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HtAccessScanRule in 0.01s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,774 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | EnvFileScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,785 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | EnvFileScanRule in 0.011s with 5 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,785 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | HiddenFilesScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,787 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SpringActuatorScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,788 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ExponentialEntityExpansionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,802 [ZAP-ActiveScanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SpringActuatorScanRule in 0.014s with 2 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,878 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HiddenFilesScanRule in 0.203s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,878 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | ExponentialEntityExpansionScanRule in 0.198s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,878 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | XsltInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:52,975 [ZAP-ActiveScanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HiddenFilesScanRule in 0.19s with 52 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,976 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | ExponentialEntityExpansionScanRule in 0.188s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:52,976 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | XsltInjectionScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,092 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | XsltInjectionScanRule in 0.214s with 68 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,093 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | HttpsAsHttpScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,111 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | HttpsAsHttpScanRule in 0.018s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,111 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | GetForPostScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,121 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | GetForPostScanRule in 0.009s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,121 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | UserAgentScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,188 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | XsltInjectionScanRule in 0.212s with 68 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,189 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | HttpsAsHttpScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,215 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | HttpsAsHttpScanRule in 0.027s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,215 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | GetForPostScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,231 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | GetForPostScanRule in 0.016s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,232 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | UserAgentScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,623 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | UserAgentScanRule in 0.502s with 120 message(s) sent and 72 alert(s) raised.
+2026-12-10 15:24:53,623 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | ScriptsActiveScanner strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,625 [ZAP-Scanner-1] INFO  HostProcess - skipped plugin [no scripts enabled] http://localhost:8089 | ScriptsActiveScanner in 0.002s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,625 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SOAPActionSpoofingActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,698 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SOAPActionSpoofingActiveScanRule in 0.073s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,699 [ZAP-Scanner-1] INFO  HostProcess - start host http://localhost:8089 | SOAPXMLInjectionActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,740 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | UserAgentScanRule in 0.509s with 120 message(s) sent and 72 alert(s) raised.
+2026-12-10 15:24:53,740 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | ScriptsActiveScanner strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,740 [ZAP-Scanner-1] INFO  HostProcess - completed host/plugin http://localhost:8089 | SOAPXMLInjectionActiveScanRule in 0.041s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,740 [ZAP-Scanner-0] INFO  HostProcess - skipped plugin [no scripts enabled] http://localhost:8089 | ScriptsActiveScanner in 0s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,740 [ZAP-Scanner-1] INFO  HostProcess - completed host http://localhost:8089 in 16.788s with 72 alert(s) raised.
+2026-12-10 15:24:53,741 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SOAPActionSpoofingActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,773 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SOAPActionSpoofingActiveScanRule in 0.032s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,773 [ZAP-Scanner-0] INFO  HostProcess - start host http://localhost:8089 | SOAPXMLInjectionActiveScanRule strength MEDIUM threshold MEDIUM
+2026-12-10 15:24:53,798 [ZAP-Scanner-0] INFO  HostProcess - completed host/plugin http://localhost:8089 | SOAPXMLInjectionActiveScanRule in 0.025s with 0 message(s) sent and 0 alert(s) raised.
+2026-12-10 15:24:53,799 [ZAP-Scanner-0] INFO  HostProcess - completed host http://localhost:8089 in 16.847s with 72 alert(s) raised.
+2026-12-10 15:24:53,799 [Thread-5135] INFO  Scanner - scanner with ID 5 completed in 16.849s
+2026-12-10 15:24:53,980 [ZAP-Automation] INFO  CommandLine - Job activeScan finished, time taken: 00:00:17
+2026-12-10 15:24:53,980 [ZAP-Automation] INFO  CommandLine - Job report started
+2026-12-10 15:24:54,356 [ZAP-Automation] INFO  CommandLine - Job report generated report /zap/wrk/zap-report/security-scan.json
+2026-12-10 15:24:54,356 [ZAP-Automation] INFO  CommandLine - Job report finished, time taken: 00:00:00
+2026-12-10 15:24:54,356 [ZAP-Automation] INFO  CommandLine - Job report started
+2026-12-10 15:24:54,509 [ZAP-Automation] INFO  CommandLine - Job report generated report /zap/wrk/zap-report/security-scan.html
+2026-12-10 15:24:54,509 [ZAP-Automation] INFO  CommandLine - Job report finished, time taken: 00:00:00
+</pre>
